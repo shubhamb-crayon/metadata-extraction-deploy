@@ -68,4 +68,6 @@ uv run lint-fix    # auto-fix linting issues
 uv run format      # auto-format code
 ```
 
-Makefile targets are also available directly — run `make help` for the full list.
+Makefile targets are also available — run `make help` for the full list.
+
+
